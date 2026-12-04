@@ -94,6 +94,11 @@ Use Case Diagram menggambarkan hubungan antara pengguna dengan fitur-fitur yang 
 Berikut merupakan hasil output program Aplikasi Perpustakaan Mini ketika dijalankan melalui terminal Python.
 
 ![Output Program](output-program%20perpus.png)
+![Output Program](output-program%20perpus%20(2).png)
+![Output Program](output-program%20perpus%20(3).png)
+![Output Program](output-program%20perpus%20(4).png)
+![Output Program](output-program%20perpus%20(5).png)
+![Output Program](output-program%20perpus%20(6).png)
 
 ## 📖 Kesimpulan
 
